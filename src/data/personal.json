@@ -1,0 +1,58 @@
+{
+  "name": "Chourouk Chaker",
+  "title": "Software Engineer",
+  "tagline": "Software Engineer!",
+  "subtitle": "Your Go To.",
+  "description": "Motivated fresh Software Engineer, passionate about building innovative solutions and continuously learning new technologies.",
+  "profileImage": "/images/malak.png",
+  "contact": {
+    "email": "ChouroukChaker6@gmail.com",
+    "phone": "+21629138089",
+    "address": "Monastir, Tunisia",
+    "github": "https://github.com/Chouroukchaker1",
+    "linkedin": "https://www.linkedin.com/in/chourouk-chaker-ba471a212/",
+    "facebook": "https://www.facebook.com/profile.php?id=61551949995985",
+    "discord": "https://discord.com/users/chourouk_chaker"
+  },
+  "features": [
+    {
+      "icon": "🖥️",
+      "title": "Backend Development",
+      "description": "Building robust backend systems, RESTful APIs, secure authentication, and scalable architectures."
+    },
+    {
+      "icon": "🌐",
+      "title": "Full Stack / Web Development",
+      "description": "Creating complete web applications from database to user interface with responsive and user-friendly designs."
+    },
+    {
+      "icon": "📱",
+      "title": "Mobile Development",
+      "description": "Developing cross-platform mobile applications with real-time functionality and seamless web integration."
+    },
+    {
+      "icon": "📊",
+      "title": "Business Intelligence & Analytics",
+      "description": "Designing dashboards, data visualizations, and analytics solutions for monitoring and decision-making."
+    },
+    {
+      "icon": "🔗",
+      "title": "DevOps & Integration",
+      "description": "Implementing DevOps pipelines, CI/CD, containerization, monitoring, and API integration."
+    },
+    {
+      "icon": "⚡",
+      "title": "Power BI & Data Analytics",
+      "description": "Creating business intelligence dashboards, data analysis, and visualization solutions to drive insights."
+    }
+  ],
+  "skills": {
+    "programmingLanguages": ["Java", "Python", "PHP", "JavaScript", "TypeScript"],
+    "webDevelopment": ["HTML", "CSS", "React", "Bootstrap", "Node.js", "Express", "Django", "Spring Boot"],
+    "mobileDevelopment": ["Flutter"],
+    "devOpsTools": ["Docker", "Git", "GitHub", "JWT", "Jenkins", "Argo CD", "Kubernetes", "Grafana", "Prometheus"],
+    "databases": ["MySQL", "PostgreSQL", "MongoDB"],
+    "architecture": ["Microservices", "WebSocket"],
+    "analytics": ["Power BI"]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "workProjects": [
+    {
+      "title": "Nouvelair - Carbon Emissions & Fuel Monitoring",
+      "company": "Nouvelair",
+      "description": "Design and development of a web application for monitoring carbon emissions and fuel consumption. Automated extraction of critical flight and fuel data from LIDO files using web scraping. Implemented secure interface with JWT authentication, dynamic data visualization, and Power BI integration. Integrated ML model for fuel consumption prediction and deployed in DevOps environment.",
+      "period": "03/02/2025 – 03/06/2025",
+      "location": "Monastir, Tunisia",
+      "technologies": ["React", "Node.js", "Express", "MongoDB", "JWT", "Power BI", "Python", "Jenkins", "Argo CD", "Kubernetes", "Grafana", "Prometheus", "Web Socket", "ML"],
+      "link": "https://github.com/Chouroukchaker1",
+      "linkType": "external"
+    },
+    {
+      "title": "Cybershield - Car Rental Management System",
+      "company": "CYBERSHIELD",
+      "description": "Design and development of a full-stack application for car rental agencies. Developed APIs for vehicle, client, booking, and invoice management. Implemented secure authentication with role-based access control and built a responsive user interface.",
+      "period": "01/06/2024 – 31/07/2024",
+      "location": "Sousse, Tunisia",
+      "technologies": ["Node.js", "Express", "MongoDB", "React", "JWT"]
+    },
+    {
+      "title": "Wind Consulting - E-commerce Tea Platform",
+      "company": "Wind Consulting",
+      "description": "Front-end development of a tea e-commerce website. The project involved translating a UI/UX design created in Figma into a responsive and user-friendly interface using React.",
+      "period": "01/07/2023 – 31/07/2023",
+      "location": "Mahdia, Tunisia",
+      "technologies": ["React", "Figma"]
+    }
+  ],
+  "personalProjects": [
+    {
+      "title": "Web Scraping",
+      "description": "Automated data extraction from awsolutions.fr and francemarches platforms, filtering relevant information to identify suitable tenders and seize opportunities early.",
+      "technologies": ["Python"]
+    },
+    {
+      "title": "Movie Reservation System",
+      "description": "Full-stack movie ticket reservation platform with secure authentication, seat selection, and booking management.",
+      "technologies": ["Spring Boot", "JWT", "React"]
+    },
+    {
+      "title": "Car Rental Management System",
+      "description": "Full-stack application for car rental agencies with RESTful APIs, JWT authentication, and role-based access control. Complete DevOps pipeline with Docker, Kubernetes, Jenkins, Prometheus, and Grafana.",
+      "technologies": ["Node.js", "Express", "MongoDB", "React", "JWT", "Docker", "Kubernetes", "Jenkins"]
+    },
+    {
+      "title": "E-commerce MERN- Skin Care Platform",
+      "description": "Comprehensive e-commerce platform for skin care products featuring product catalog, shopping cart, user authentication, and order management.",
+      "technologies": ["Node.js", "Express.js", "React", "MongoDB"]
+    },
+    {
+      "title": "Hotel Room Reservation- Microservices",
+      "description": "Scalable backend application using microservices architecture with event-driven communication and distributed data management.",
+      "technologies": ["Kafka", "MongoDB", "gRPC", "REST", "GraphQL", "Postman"]
+    },
+    {
+      "title": "Mobile Fruit Market Application",
+      "description": "Mobile marketplace for fruit vendors and customers with intuitive Flutter frontend and robust Node.js backend.",
+      "technologies": ["Flutter", "Node.js", "Express.js", "MongoDB"]
+    },
+    {
+      "title": "Symfony Exam Management System",
+      "description": "Comprehensive web application for exam management with user management, scheduling, grading, and reporting.",
+      "technologies": ["Symfony", "PHP", "MySQL"]
+    }
+  ]
+}
