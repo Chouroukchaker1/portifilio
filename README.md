@@ -1,4 +1,4 @@
-# Malak Grami - Portfolio
+#  - Portfolio
 
 A clean, modern React portfolio website built with a component-based architecture and JSON data management.
 
