@@ -48,14 +48,10 @@ const AnimatedBlog = () => {
       }))
     },
     {
-      title: "Scrapping Tool",
+      title: "Scrapping Tool ",
       description: "A powerful data extraction tool designed to efficiently collect and analyze web data for businesses and researchers.",
       icon: "📊",
-      images: Array.from({ length: 3 }, (_, i) => ({
-        src: `images/scrappingtool/${i + 1}.png`,
-        alt: `Scrapping Tool Screenshot ${i + 1}`,
-        desc: `Screenshot ${i + 1} of Scrapping Tool's interface`
-      }))
+      video: "/images/Tunipa.mp4"
     },
     {
       title: "Power BI Dashboard",
@@ -79,14 +75,10 @@ const AnimatedBlog = () => {
       }))
     },
     {
-      title: "Microservices",
-      description: "Building modular and scalable applications to enhance performance and flexibility for modern businesses.",
+      title: "Alamine App",
+      description: "Plateforme vente produits.",
       icon: "🛠️",
-      images: Array.from({ length: 5 }, (_, i) => ({
-        src: `images/microservices/${i + 1}.png`,
-        alt: `Microservices Screenshot ${i + 1}`,
-        desc: `Screenshot ${i + 1} of Microservices' interface`
-      }))
+      video: "/images/amine.mp4"
     },
     {
        title: "Fruit Mobile Market",
@@ -99,11 +91,90 @@ const AnimatedBlog = () => {
     desc: `Screenshot ${i + 1} of Fruit Mobile Market's interface`,
     className: "w-96 h-96 object-contain rounded-xl shadow-lg" // Bigger images
       }))
+    },
+    {
+      title: "Clubs",
+      description: "Clubs et activités — maîtrise et présentation de projets importants.",
+      icon: "🎓",
+      images: [
+        {
+          src: "images/nuit dinfo.png",
+          alt: "Nuit Dinfo club image",
+          desc: "Nuit Dinfo"
+        },
+        {
+          src: "images/info.png",
+          alt: "Info club image",
+          desc: "Info"
+        },
+        {
+          src: "images/infi.png",
+          alt: "Infi club image",
+          desc: "Infi"
+        },
+        {
+          src: "images/inf.png",
+          alt: "Inf club image",
+          desc: "Inf"
+        },
+        {
+          src: "images/if.png",
+          alt: "If club image",
+          desc: "If"
+        },
+        {
+          src: "images/nuit.png",
+          alt: "Nuit club image",
+          desc: "Nuit"
+        }
+      ]
+    },
+    {
+      title: "Applet Certificate",
+      description: "Diplômes et certificats professionnels.",
+      icon: "🏆",
+      images: [
+        {
+          src: "images/1.1.png",
+          alt: "Applet Certificate 1.1",
+          desc: "Applet Certificate 1.1"
+        },
+        {
+          src: "images/2.1.png",
+          alt: "Applet Certificate 2.1",
+          desc: "Applet Certificate 2.1"
+        },
+        {
+          src: "images/3.1.png",
+          alt: "Applet Certificate 3.1",
+          desc: "Applet Certificate 3.1"
+        },
+        {
+          src: "images/4.1.png",
+          alt: "Applet Certificate 4.1",
+          desc: "Applet Certificate 4.1"
+        },
+        {
+          src: "images/5.1.png",
+          alt: "Applet Certificate 5.1",
+          desc: "Applet Certificate 5.1"
+        },
+        {
+          src: "images/6.1.png",
+          alt: "Applet Certificate 6.1",
+          desc: "Applet Certificate 6.1"
+        }
+      ]
     }
   ];
 
   const BlogCard = ({ post, index }) => {
-    const [currentImageIndex, setCurrentImageIndex] = useState(0);
+    const [currentImageIndex, setCurrentImageIndex] = useState(() => {
+      if (post.title === 'Fruit Mobile Market') {
+        return Math.max(0, Math.min(10, post.images.length - 1));
+      }
+      return 0;
+    });
 
     const handlePrevImage = () => {
       setCurrentImageIndex((prevIndex) =>
@@ -133,26 +204,40 @@ const AnimatedBlog = () => {
             <p className="card-description">{post.description}</p>
           </div>
           
-          <div className="carousel">
-            <div className="carousel-inner">
-              <img 
-                src={post.images[currentImageIndex].src || 'images/placeholder.png'} 
-                alt={post.images[currentImageIndex].alt} 
-                className="image-placeholder"
-                onError={(e) => {
-                  console.error(`Failed to load image: ${post.images[currentImageIndex].src}`);
-                  e.target.src = 'images/placeholder.png';
-                }}
-              />
-              <p className="image-description">{post.images[currentImageIndex].desc}</p>
-              <button className="carousel-arrow carousel-arrow-left" onClick={handlePrevImage}>
-                ←
-              </button>
-              <button className="carousel-arrow carousel-arrow-right" onClick={handleNextImage}>
-                →
-              </button>
+          {post.video ? (
+            <div className="carousel">
+              <div className="carousel-inner">
+                <video
+                  src={post.video}
+                  controls
+                  loop
+                  muted
+                  className="video-placeholder"
+                />
+              </div>
             </div>
-          </div>
+          ) : (
+            <div className="carousel">
+              <div className="carousel-inner">
+                <img 
+                  src={post.images[currentImageIndex].src || 'images/placeholder.png'} 
+                  alt={post.images[currentImageIndex].alt} 
+                  className="image-placeholder"
+                  onError={(e) => {
+                    console.error(`Failed to load image: ${post.images[currentImageIndex].src}`);
+                    e.target.src = 'images/placeholder.png';
+                  }}
+                />
+                <p className="image-description">{post.images[currentImageIndex].desc}</p>
+                <button className="carousel-arrow carousel-arrow-left" onClick={handlePrevImage}>
+                  ←
+                </button>
+                <button className="carousel-arrow carousel-arrow-right" onClick={handleNextImage}>
+                  →
+                </button>
+              </div>
+            </div>
+          )}
           
           <div className="progress-bar-custom"></div>
         </div>
@@ -327,6 +412,7 @@ const AnimatedBlog = () => {
         .carousel-inner {
           position: relative;
           text-align: center;
+          min-height: 260px;
         }
 
         .carousel-arrow {
@@ -356,7 +442,8 @@ const AnimatedBlog = () => {
           right: 10px;
         }
 
-        .image-placeholder {
+        .image-placeholder,
+        .video-placeholder {
           height: 200px;
           width: 100%;
           max-width: 400px;
@@ -368,7 +455,8 @@ const AnimatedBlog = () => {
           cursor: pointer;
         }
 
-        .image-placeholder:hover {
+        .image-placeholder:hover,
+        .video-placeholder:hover {
           transform: scale(1.05);
           box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
         }

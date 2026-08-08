@@ -16,6 +16,20 @@ const Hero = () => {
           <p className="hero-tagline">
             {personalData.subtitle}
           </p>
+          {personalData.stats && (
+            <div className="hero-stats" style={{ display: 'flex', gap: '1.5rem', marginTop: '1.5rem' }}>
+              {personalData.stats.map((stat, idx) => (
+                <div key={idx} className="stat">
+                  <div className="stat-value" style={{ fontSize: '1.25rem', fontWeight: 700 }}>
+                    {stat.value}
+                  </div>
+                  <div className="stat-label" style={{ fontSize: '0.9rem' }}>
+                    {stat.label}
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
           <div style={{ marginTop: '2rem' }}>
             <Link to="/contact" className="cta-button">
               Contact Me!

@@ -1,6 +1,33 @@
 {
   "experiences": [
     {
+      "company": "Amine Commerce",
+      "position": "IT Manager & Software Developer",
+      "period": "Dec 2025 – Present",
+      "location": "Tunisia,Tebolba",
+      "logo": "/images/amine_commerce_logo.png",
+      "description": "Designing and developing a full e-commerce platform and digitising company data management.",
+      "responsibilities": [
+        "▸ Designing and developing a full e-commerce platform for a wholesale construction-materials company",
+        "▸ Digitising and automating paper-based data management with structured cloud archiving"
+      ],
+      "technologies": ["Python", "React", "PostgreSQL"]
+    },
+    {
+      "company": "Tunipages",
+      "position": "Software Engineer",
+      "period": "Jul 2025 – Nov 2026",
+      "location": "Tunisia,Monastir",
+      "logo": "/images/logo tunipages.png",
+      "description": "Built an automated web-scraping platform and integrated AI-driven classification and notifications.",
+      "responsibilities": [
+        "▸ Built an automated web-scraping platform for public tender portals",
+        "▸ Integrated an AI agent for intelligent sector detection and automatic tender categorisation",
+        "▸ Implemented a real-time notification system matching tenders to user profiles"
+      ],
+      "technologies": ["Python", "Node.js", "React", "PostgreSQL", "AI Integration", "Web Scraping"]
+    },
+    {
       "company": "Nouvelair",
       "position": "Final Year Internship",
       "period": "03/02/2025 – 03/06/2025",
@@ -16,6 +43,20 @@
         "React", "Node.js", "Express", "MongoDB", "JWT", "Power BI",
         "Python", "Jenkins", "Argo CD", "Kubernetes", "Grafana", "Prometheus", "WebSocket", "ML"
       ]
+    },
+    {
+      "company": "Alamir Education",
+      "position": "IT Manager & Technical Educator",
+      "period": "Aug 2023 – Jan 2025",
+      "location": "Bekalta, Tunisia",
+      "logo": "/images/alamir_education_logo.png",
+      "description": "Managed IT infrastructure supporting educational programmes and delivered technical training sessions.",
+      "responsibilities": [
+        "▸ Managed IT infrastructure supporting educational programmes",
+        "▸ Delivered technical training sessions to IT-track students",
+        "▸ Administered the organisation's e-learning platform"
+      ],
+      "technologies": ["IT Infrastructure", "Training", "e-Learning Platform"]
     },
     {
       "company": "Cybershield",

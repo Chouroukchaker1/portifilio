@@ -3,8 +3,18 @@
   "title": "Software Engineer",
   "tagline": "Software Engineer!",
   "subtitle": "Your Go To.",
-  "description": "Motivated fresh Software Engineer, passionate about building innovative solutions and continuously learning new technologies.",
+  "description": "Ingénieure logicielle motivée avec plus de deux ans d'expérience, passionnée par la création de solutions innovantes et l'apprentissage continu de nouvelles technologies.",
   "profileImage": "/images/malak.png",
+  "stats": [
+    {
+      "label": "Years Experience",
+      "value": "+2"
+    },
+    {
+      "label": "Projects Completed",
+      "value": "+12"
+    }
+  ],
   "contact": {
     "email": "ChouroukChaker6@gmail.com",
     "phone": "+21629138089",

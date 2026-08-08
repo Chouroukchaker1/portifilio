@@ -1,38 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { Award, GraduationCap, Code, MapPin, ChevronRight, Zap, CheckCircle } from 'lucide-react';
-
-// Simulated data (replace with your actual data)
-const personalData = {
-  name: "Chourouk Chaker",
-  profileImage: "/images/malak.png",
-  features: [
-    {
-      icon: "🚀",
-      title: "Innovation",
-      description: "Creating creative and high-performing solutions with the latest technologies",
-      color: "#000000" // Black text for feature
-    },
-    {
-      icon: "⚡",
-      title: "Performance",
-      description: "Optimizing and developing fast, scalable applications",
-      color: "#000000" // Black text for feature
-    },
-    {
-      icon: "🎯",
-      title: "Precision",
-      description: "Attention to detail and delivery of professional-quality projects",
-      color: "#000000" // Black text for feature
-    },
-    {
-      icon: "🤝",
-      title: "Collaboration",
-      description: "Effective teamwork and transparent communication",
-      color: "#000000" // Black text for feature
-    }
-  ]
-};
+import personalData from '../data/personal.json';
 
 const Home = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -42,10 +11,16 @@ const Home = () => {
     setIsVisible(true);
   }, []);
 
-  const stats = [
-    { label: "Projects Completed", value: "10+", icon: <Code size={24} /> },
-    { label: "Technologies", value: "8+", icon: <Zap size={24} /> }
-  ];
+  const stats = (personalData.stats && personalData.stats.length > 0)
+    ? personalData.stats.map((s) => ({
+        label: s.label,
+        value: s.value,
+        icon: s.label && s.label.toLowerCase().includes('project') ? <Code size={24} /> : <Award size={24} />
+      }))
+    : [
+        { label: "Projects Completed", value: "10+", icon: <Code size={24} /> },
+        { label: "Technologies", value: "8+", icon: <Zap size={24} /> }
+      ];
 
   const skills = [
     { name: "Backend Systems", icon: "🖥️", description: "I build robust backend systems using NestJS, Python Rest Framework, and FastAPI. I develop RESTful APIs, implement JWT authentication, integrate machine learning models, and create microservices architecture with Redis for scalable applications." },
@@ -355,7 +330,7 @@ const Home = () => {
               {[
                 {
                   icon: <GraduationCap size={24} />,
-                  title: "Software Engineering Student",
+                  title: "Software Engineering ",
                   subtitle: "Polytechnique Sousse (2022-2025)",
                   color: "#10b981"
                 },
